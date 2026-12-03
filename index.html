@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Profil pribadi Xen, seorang siswa SMA.">
+  <title>Xen | Profil Pribadi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="logo">Xen.</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <p class="hero-hello">Halo, saya</p>
+        <h1>Xen</h1>
+        <p class="hero-desc">
+          Seorang siswa SMA yang sedang belajar membuat website
+          yang sederhana, rapi, dan nyaman dipakai.
+        </p>
+        <a href="#about" class="btn">Kenali Saya</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <h2>Tentang saya</h2>
+        <div class="about-text">
+          <p>
+            Saya Xen, seorang siswa SMA yang tertarik pada dunia teknologi.
+            Saya sedang belajar membangun website dari dasar dan senang
+            mengubah ide menjadi halaman yang bisa dilihat orang lain.
+          </p>
+          <p>
+            Di luar sekolah, saya suka membaca, menggambar sketsa, dan
+            mencoba hal-hal baru. Saya ingin terus belajar dan menambah
+            pengalaman setiap hari.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <h2>Kemampuan</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>HTML</h3>
+            <p>Menyusun struktur halaman yang rapi dan semantik.</p>
+          </article>
+          <article class="card">
+            <h3>CSS</h3>
+            <p>Membuat tampilan responsif dengan Flexbox dan Grid.</p>
+          </article>
+          <article class="card">
+            <h3>JavaScript</h3>
+            <p>Menambah interaksi sederhana pada halaman web.</p>
+          </article>
+          <article class="card">
+            <h3>Desain UI</h3>
+            <p>Memilih warna, font, dan jarak agar enak dilihat.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container contact-wrap">
+        <h2>Hubungi saya</h2>
+        <p class="contact-intro">Ada pertanyaan atau tawaran kerja sama? Kirim pesan di sini.</p>
+
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Nama</label>
+            <input type="text" id="name" name="name" placeholder="Nama lengkap Anda">
+            <small class="error" id="nameError"></small>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="nama@email.com">
+            <small class="error" id="emailError"></small>
+          </div>
+
+          <div class="field">
+            <label for="message">Pesan</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tulis pesan Anda"></textarea>
+            <small class="error" id="messageError"></small>
+          </div>
+
+          <button type="submit" class="btn">Kirim pesan</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Xen. Semua hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
